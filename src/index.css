@@ -1,0 +1,288 @@
+@import "tailwindcss";
+
+/* Design tokens, measured from the reference site's stylesheet. */
+@theme {
+  --font-sans: "Jost", "Tajawal", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel", "Amiri", ui-serif, Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Amiri", ui-serif, Georgia, serif;
+
+  --color-ink: #0b0907;
+  --color-night: #15100c;
+  --color-gold: #c79a4c;
+  --color-gold-light: #e9cf91;
+  --color-mist: #efe6d8;
+  --color-mist-dim: #a99d8c;
+
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Soft-edged cut-outs (back row of ingredients, note thumbnails). */
+@utility feather {
+  -webkit-mask-image:
+    linear-gradient(90deg, #0000, #000 7% 93%, #0000),
+    linear-gradient(#0000, #000 5% 95%, #0000);
+  mask-image:
+    linear-gradient(90deg, #0000, #000 7% 93%, #0000),
+    linear-gradient(#0000, #000 5% 95%, #0000);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
+}
+
+@utility glass {
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  background: linear-gradient(140deg, #ffffff12, #ffffff04);
+}
+
+/* Arabic: Amiri for display/editorial, Tajawal for text, no tracking, larger sizes. */
+html[lang="ar"] {
+  --font-display: "Amiri", ui-serif, serif;
+  --font-editorial: "Amiri", ui-serif, serif;
+  --font-sans: "Tajawal", ui-sans-serif, system-ui, sans-serif;
+}
+html[lang="ar"] [class*="tracking-"] {
+  letter-spacing: 0 !important;
+}
+html[lang="ar"] .text-\[10px\] {
+  font-size: 13px;
+}
+html[lang="ar"] .text-\[11px\] {
+  font-size: 14px;
+}
+html[lang="ar"] .text-\[13px\] {
+  font-size: 18px;
+}
+html[lang="ar"] .text-xs {
+  font-size: 0.875rem;
+}
+html[lang="ar"] .text-sm {
+  font-size: 0.95rem;
+}
+html[lang="ar"] .text-\[15px\] {
+  font-size: 17px;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-lg {
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-xl {
+  font-size: 1.75rem;
+  line-height: 1.45;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-2xl {
+  font-size: 2rem;
+  line-height: 1.4;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-3xl {
+  font-size: 2.5rem;
+  line-height: 1.35;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-4xl {
+  font-size: 3rem;
+  line-height: 1.3;
+}
+html[lang="ar"] :is(.font-display, .font-editorial).text-5xl {
+  font-size: 3.5rem;
+  line-height: 1.25;
+}
+@media (min-width: 48rem) {
+  html[lang="ar"] .md\:text-base {
+    font-size: 1.2rem;
+  }
+  html[lang="ar"] .md\:text-\[11px\] {
+    font-size: 14px;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-xl {
+    font-size: 1.6rem;
+    line-height: 1.4;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-3xl {
+    font-size: 2.4rem;
+    line-height: 1.3;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-6xl {
+    font-size: 4rem;
+    line-height: 1.2;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-7xl {
+    font-size: 3.75rem;
+    line-height: 1.2;
+  }
+  html[lang="ar"] #showcase .md\:text-3xl {
+    white-space: nowrap;
+  }
+}
+html[lang="ar"] #showcase button.rounded-full {
+  white-space: nowrap;
+}
+@media (min-width: 48rem) and (max-width: 63.99rem) {
+  html[lang="ar"] #showcase .md\:text-\[11px\] {
+    font-size: 13px;
+  }
+  html[lang="ar"] #showcase .md\:gap-6 {
+    column-gap: 1rem;
+  }
+}
+@media (min-width: 64rem) {
+  html[lang="ar"] .md\:text-base {
+    font-size: 1.3rem;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-xl {
+    font-size: 2rem;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-3xl {
+    font-size: 3.25rem;
+    line-height: 1.3;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-6xl {
+    font-size: 4.75rem;
+    line-height: 1.2;
+  }
+  html[lang="ar"] :is(.font-display, .font-editorial).md\:text-7xl {
+    font-size: 5.5rem;
+    line-height: 1.15;
+  }
+}
+html[lang="ar"] #materials {
+  padding-top: 3.5rem;
+  padding-bottom: 0;
+}
+html[lang="ar"] #shop {
+  padding-top: 3rem;
+  padding-bottom: 3.5rem;
+}
+html[lang="ar"] #house {
+  padding-top: 3.5rem;
+  padding-bottom: 2.5rem;
+}
+html[lang="ar"] footer {
+  margin-top: 0;
+  padding-top: 2.5rem;
+}
+@media (min-width: 48rem) {
+  html[lang="ar"] #materials {
+    padding-top: 5rem;
+  }
+  html[lang="ar"] #shop {
+    padding-top: 4.5rem;
+    padding-bottom: 5rem;
+  }
+  html[lang="ar"] #house {
+    padding-top: 5rem;
+    padding-bottom: 6rem;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  background: var(--color-ink);
+  color: var(--color-mist);
+  font-family: var(--font-sans);
+  font-weight: 300;
+  overflow-x: hidden;
+}
+::selection {
+  background: color-mix(in srgb, var(--color-gold) 40%, transparent);
+  color: #fff;
+}
+:focus-visible {
+  outline: 1px solid var(--color-gold-light);
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+/* Film grain over the whole page. */
+.grain:after {
+  content: "";
+  z-index: 60;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  position: fixed;
+  inset: -50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes hassaan-lean {
+  0%,
+  to {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(1.2deg);
+  }
+}
+@keyframes hassaan-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(18%) scale(0.85, 0.9);
+  }
+  18% {
+    opacity: 0.85;
+  }
+  70% {
+    opacity: 0.55;
+  }
+  to {
+    opacity: 0;
+    transform: translate(4%, -34%) scale(1.3, 1.25);
+  }
+}
+@keyframes hassaan-rise-alt {
+  0% {
+    opacity: 0;
+    transform: translateY(20%) scale(-0.8, 0.9);
+  }
+  22% {
+    opacity: 0.7;
+  }
+  75% {
+    opacity: 0.45;
+  }
+  to {
+    opacity: 0;
+    transform: translate(-6%, -30%) scale(-1.25, 1.2);
+  }
+}
+@keyframes hassaan-drift {
+  0%,
+  to {
+    opacity: 0.14;
+    transform: translate(-3%) scale(1.05);
+  }
+  50% {
+    opacity: 0.26;
+    transform: translate(3%, -3%) scale(1.12);
+  }
+}
+@keyframes hassaan-marquee {
+  0% {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+@keyframes hassaan-glow {
+  0%,
+  to {
+    opacity: 0.75;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html:not(.motion-full) .ambient {
+    animation: none !important;
+  }
+}
