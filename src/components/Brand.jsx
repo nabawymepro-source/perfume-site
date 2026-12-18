@@ -7,7 +7,7 @@ const FINISH = {
   ink: `#120d09`,
   ivory: `#efe6d8`,
 }
-const ASPECT = { mark: 807 / 1144, wordmark: 1493 / 327 }
+const ASPECT = { mark: 447 / 480, wordmark: 697 / 264 }
 
 function Foil({ src, aspect, finish, className, style, label }) {
   return (
@@ -38,7 +38,7 @@ export function Wordmark({ finish = `gold`, className = `h-10` }) {
       aspect={ASPECT.wordmark}
       finish={finish}
       className={className}
-      label={`Hassaan Perfumes — حسان للعطور`}
+      label={`Atheer Premium Perfumes — أثير`}
     />
   )
 }
@@ -47,7 +47,7 @@ export function Lockup({ finish = `gold`, className = `` }) {
   return (
     <span className={`inline-flex flex-col items-center gap-4 ${className}`}>
       <Mark finish={finish} className="h-24" />
-      <Wordmark finish={finish} className="h-12" />
+      <Wordmark finish={finish} className="h-20" />
     </span>
   )
 }

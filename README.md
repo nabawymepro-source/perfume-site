@@ -2,6 +2,8 @@
 
 A rebuild of <https://hassaann.com/> (checked 18 Dec 2026) with the site's own images, fonts,
 copy and motion. Every state compared matches the original pixel for pixel (see *Validation*).
+Since then the logo was changed to the owner's new Atheer «أثير» logo (`docs/logo/atheer-logo.webp`),
+so the logo in the header, The House and the footer no longer matches the live site.
 
 > **Images and brand.** All pictures, the logo and the copy belong to Hassaan Perfumes, whose
 > repository this is.
@@ -70,16 +72,17 @@ Arabic flips the whole page right to left with Amiri and Tajawal.
 
 ## Images
 
-All 64 files, 3.7 MB, downloaded from the store on 18 Dec 2026, unchanged. The CDN sends AVIF to
+All 64 files, 3.7 MB, downloaded from the store on 18 Dec 2026. The two logo files (`mark.png`,
+`wordmark.png`) were later replaced with the owner's new Atheer logo; the other 62 are unchanged. The CDN sends AVIF to
 browsers that accept it and converts to PNG/JPEG for others; the files here are the AVIF that
 browsers receive. Sizes are the files' own pixels; the page scales them with their original aspect
-ratios. None was replaced, generated or edited. No asset failed to download.
+ratios. None of the other 62 was replaced, generated or edited. No asset failed to download.
 
 | File | Pixels | Size | Used for | Original URL |
 | --- | --- | --- | --- | --- |
-| `public/assets/brand/mark.png` | 807x1144 | 58 KB | Header logo, The House badge, footer lockup, favicon (gold foil seen through it) | https://hassaann.com/cdn/shop/t/2/assets/brand--mark.png |
+| `public/assets/brand/mark.png` | 447x480 | 20 KB | Header logo, The House badge, footer lockup, favicon (gold foil seen through it). The Atheer «أثير» flame, cut from `docs/logo/atheer-logo.webp` | The owner's new logo (was https://hassaann.com/cdn/shop/t/2/assets/brand--mark.png) |
 | `public/assets/brand/og-share.jpg` | 1200x630 | 141 KB | Social share picture (og:image). Not on the page | https://hassaann.com/cdn/shop/t/2/assets/brand--og-share.jpg |
-| `public/assets/brand/wordmark.png` | 1493x327 | 61 KB | Footer lockup «HASSAAN PERFUMES حسان للعطور» | https://hassaann.com/cdn/shop/t/2/assets/brand--wordmark.png |
+| `public/assets/brand/wordmark.png` | 697x264 | 12 KB | Footer lockup «ATHEER أثير PREMIUM PERFUMES», cut from `docs/logo/atheer-logo.webp` | The owner's new logo (was https://hassaann.com/cdn/shop/t/2/assets/brand--wordmark.png) |
 | `public/assets/fx/smoke-1.avif` | 1400x934 | 51 KB | Hero: drifting smoke band behind the bottle | https://hassaann.com/cdn/shop/t/2/assets/fx--smoke-1.avif |
 | `public/assets/fx/smoke-2.avif` | 932x1400 | 22 KB | Hero: three rising smoke plumes | https://hassaann.com/cdn/shop/t/2/assets/fx--smoke-2.avif |
 | `public/assets/scene/bottle-bliss.avif` | 424x1078 | 37 KB | Bottle: hero, bottle index, shop card, The House cards, panels, bag | https://hassaann.com/cdn/shop/t/2/assets/scene--bottle-bliss.avif |
