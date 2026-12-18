@@ -1,12 +1,13 @@
-# Hassaan Perfumes · حسان للعطور: a 1:1 clone of hassaann.com
+# Atheer · أثير: the perfume store, rebuilt 1:1 from hassaann.com
 
 A rebuild of <https://hassaann.com/> (checked 18 Dec 2026) with the site's own images, fonts,
 copy and motion. Every state compared matches the original pixel for pixel (see *Validation*).
-Since then the logo was changed to the owner's new Atheer «أثير» logo (`docs/logo/atheer-logo.webp`),
-so the logo in the header, The House and the footer no longer matches the live site.
+Since then the brand was renamed Atheer «أثير»: the logo (`docs/logo/atheer-logo.webp`), the name
+and the slogan («Crafted to Leave an Impression.» / «صُنع ليترك أثرًا.») changed, so those no longer
+match the live site. The bottle photos still carry the old Hassaan logo.
 
-> **Images and brand.** All pictures, the logo and the copy belong to Hassaan Perfumes, whose
-> repository this is.
+> **Images and brand.** All pictures, the logo and the copy belong to the brand (Hassaan Perfumes,
+> now Atheer), whose repository this is.
 
 ## Run it
 
@@ -54,9 +55,9 @@ Every URL of the store serves the same one-page storefront. What changes:
 
 | URL | What shows | Title |
 | --- | --- | --- |
-| `/` and every other path (collections, `/pages/contact`, `/pages/links`, `/search`, policies, 404) | The page | `Hassaan Perfumes · حسان للعطور` (Shopify gives other paths their own titles) |
-| `/products/royal-oud`, `musk`, `bliss`, `elite`, `majestic`, `veron` | The page with that scent's panel open | `Bliss · Hassaan Perfumes`, … |
-| `/cart` | The page with the bag open | `Your Shopping Cart · Hassaan Perfumes` |
+| `/` and every other path (collections, `/pages/contact`, `/pages/links`, `/search`, policies, 404) | The page | `Atheer · أثير` (Shopify gives other paths their own titles) |
+| `/products/royal-oud`, `musk`, `bliss`, `elite`, `majestic`, `veron` | The page with that scent's panel open | `Bliss · Atheer`, … |
+| `/cart` | The page with the bag open | `Your Shopping Cart · Atheer` |
 
 The privacy policy text exists only in the page's `<noscript>`; visitors with JavaScript see the
 storefront, so it is not part of the clone. `/account/login` is Shopify's own sign-in.

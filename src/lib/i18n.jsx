@@ -2,8 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState } 
 
 // Every string on the site, in English and Arabic, as the reference site has them.
 export const STRINGS = {
-  brand: { en: `Hassaan Perfumes`, ar: `حسان للعطور` },
-  tagline: { en: `Crafted Luxury.`, ar: `فخامةٌ مصنوعة بإتقان.` },
+  brand: { en: `Atheer`, ar: `أثير` },
+  tagline: { en: `Crafted to Leave an Impression.`, ar: `صُنع ليترك أثرًا.` },
   'nav.shop': { en: `Shop`, ar: `المتجر` },
   'nav.maison': { en: `The House`, ar: `الدار` },
   'nav.bag': { en: `Bag`, ar: `الحقيبة` },
@@ -61,8 +61,8 @@ export const STRINGS = {
   'line.black': { en: `Black collection`, ar: `المجموعة السوداء` },
   'shop.view': { en: `View`, ar: `عرض` },
   'story.p1': {
-    en: `Hassaan begins with a name drawn as a single flame of calligraphy — pressed in gold on every bottle, box and seal we make.`,
-    ar: `تبدأ حسان باسمٍ مرسومٍ كشعلةٍ واحدة من الخط العربي — مختومٍ بالذهب على كل زجاجةٍ وعلبةٍ وختمٍ نصنعه.`,
+    en: `Atheer begins with a name drawn as a single flame of calligraphy — pressed in gold on every bottle, box and seal we make.`,
+    ar: `تبدأ أثير باسمٍ مرسومٍ كشعلةٍ واحدة من الخط العربي — مختومٍ بالذهب على كل زجاجةٍ وعلبةٍ وختمٍ نصنعه.`,
   },
   'story.p2': {
     en: `Our perfumes are composed the way a home is perfumed for guests: oud warming in the mabkhara, smoke rising through the room, gold catching the light.`,

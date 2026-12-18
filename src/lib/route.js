@@ -8,8 +8,8 @@ const product = path.match(/\/products\/([^/?#]+)/)?.[1] ?? null
 export const OPEN_PRODUCT = PRODUCTS.findIndex((p) => p.id === product)
 export const OPEN_CART = /\/cart\/?$/.test(path)
 
-const TITLES = { cart: `Your Shopping Cart · Hassaan Perfumes` }
+const TITLES = { cart: `Your Shopping Cart · Atheer` }
 if (typeof document !== `undefined`) {
-  if (OPEN_PRODUCT >= 0) document.title = `${PRODUCTS[OPEN_PRODUCT].name.en} · Hassaan Perfumes`
+  if (OPEN_PRODUCT >= 0) document.title = `${PRODUCTS[OPEN_PRODUCT].name.en} · Atheer`
   else if (OPEN_CART) document.title = TITLES.cart
 }
